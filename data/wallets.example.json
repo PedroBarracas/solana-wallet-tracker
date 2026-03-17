@@ -1,0 +1,20 @@
+[
+    {
+        "name": "whale_alpha",
+        "address": "ExAmP1eAddr3ssAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "emoji": "🐋",
+        "tags": []
+    },
+    {
+        "name": "degen_trader",
+        "address": "ExAmP1eAddr3ssBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "emoji": "💰",
+        "tags": []
+    },
+    {
+        "name": "sniper_bot",
+        "address": "ExAmP1eAddr3ssCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+        "emoji": "🎯",
+        "tags": []
+    }
+]

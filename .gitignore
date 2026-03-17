@@ -1,0 +1,8 @@
+node_modules/
+.env
+.claude/
+logs.txt
+*.js
+*.d.ts
+*.js.map
+data/wallets.json
